@@ -1,0 +1,40 @@
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange [32m<=[39m period[36m.[39m[35mbegin[39m [32m+[39m [33m[5 years, 0 months, 0 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange [32m>=[39m period[36m.[39m[35mend[39m [32m+[39m [33m[5 years, 0 months, 0 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange [32m-[39m other_sale[36m.[39m[35mdate_of_sale_or_exchange[39m
+[34m│[39m [32m<=[39m [33m[2 years, 0 months, 0 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m [34m([39maggregate_periods_from_last_five_years
+[34m│[39m    property_usage_as_principal_residence[34m)[39m
+[34m│[39m [32m>=[39m [33m[0 years, 0 months, 730 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m [34m([39maggregate_periods_from_last_five_years property_ownage[34m)[39m
+[34m│[39m [32m>=[39m [33m[0 years, 0 months, 730 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m<[39m date_of_sale_or_exchange
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange
+[34m│[39m [32m<=[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m+[39m [33m[2 years, 0 months, 0 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m<[39m date_of_sale_or_exchange
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange
+[34m│[39m [32m<=[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m+[39m [33m[2 years, 0 months, 0 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m<[39m date_of_sale_or_exchange
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_of_sale_or_exchange
+[34m│[39m [32m<=[39m single_data[36m.[39m[35mdate_of_spouse_death[39m [32m+[39m [33m[2 years, 0 months, 0 days][39m
+[34m└─[39m

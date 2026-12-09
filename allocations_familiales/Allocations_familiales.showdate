@@ -1,0 +1,266 @@
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m âge_l512_3_2 [32m>[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m x1[36m.[39m1 [32m<[39m x2[36m.[39m1
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m [33m[11 years, 0 months, 0 days][39m [32m<=[39m [33m2008-04-30[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2018-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2018-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2019-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2019-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2020-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2020-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2021-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2021-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2018-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2018-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2019-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2019-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2020-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2020-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2021-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2021-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m prestations_familiales[36m.[39m[35mâge_l512_3_2[39m
+[34m│[39m [32m-[39m date_courante
+[34m│[39m [32m<[39m [33m[0 years, 0 months, 365 days][39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2011-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2011-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2012-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2012-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2013-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2013-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2014-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2014-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2015-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2015-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2016-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2016-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2017-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2017-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2018-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2018-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2019-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2019-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2020-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2020-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2011-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2011-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2012-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2012-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2013-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2013-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2014-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2014-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2015-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2015-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2016-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2016-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2017-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2017-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2018-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2018-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2019-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2019-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2020-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2020-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m âge_minimum_alinéa_1_l521_3 enfant
+[34m│[39m [32m<=[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m âge_minimum_alinéa_1_l521_3 enfant
+[34m│[39m [32m<=[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2011-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2011-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2012-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2012-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2013-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2013-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2014-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2014-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2015-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2015-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2016-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2016-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2017-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2017-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2018-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2018-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2019-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2019-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m>=[39m [33m2020-01-01[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m date_courante [32m<=[39m [33m2020-12-31[39m
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m [33m[11 years, 0 months, 0 days][39m [32m<=[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m [33m[16 years, 0 months, 0 days][39m [32m>[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35mdate_de_naissance[39m [32m+[39m [33m[16 years, 0 months, 0 days][39m [32m<=[39m date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35md_date_de_naissance[39m [32m+[39m [33m[3 years, 0 months, 0 days][39m [32m>=[39m i_date_courante
+[34m└─[39m
+[34m┌─[[32m[1mRESULT[0;32m[34m]─[39m
+[34m│[39m enfant[36m.[39m[35md_date_de_naissance[39m [32m+[39m [33m[16 years, 0 months, 0 days][39m
+[34m│[39m [32m>=[39m i_date_courante
+[34m└─[39m
